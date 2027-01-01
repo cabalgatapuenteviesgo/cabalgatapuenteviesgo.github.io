@@ -1,0 +1,36 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Auto Sacramental y Cabalgata de Reyes de Puente Viesgo',
+  description = 'Vive el Auto Sacramental y la Cabalgata de Reyes de Puente Viesgo: programa, escenas, recorrido, accesibilidad y aparcamiento.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111b2b" />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+    <link rel="icon" type="image/webp" href="/images/logo-asociacion.webp" />
+    <link rel="preconnect" href="https://tile.openstreetmap.org" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <slot />
+    <script is:inline src="/map-data.js"></script>
+    <script>
+      import '../scripts/map.ts';
+    </script>
+  </body>
+</html>

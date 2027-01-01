@@ -1,0 +1,356 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const scenes = [
+  {
+    image: '/images/foto-08.webp',
+    alt: 'María y José avanzan con su burro por Puente Viesgo',
+    eyebrow: 'La Sagrada Familia',
+    title: 'El camino a Belén',
+    description:
+      'María y José recorren el pueblo buscando refugio. Su llegada da comienzo al relato del Nacimiento.',
+  },
+  {
+    image: '/images/foto-12.webp',
+    alt: 'El palacio de Herodes, recreado con decorados y personajes de época',
+    eyebrow: 'La corte de Herodes',
+    title: 'Una visita al palacio',
+    description:
+      'Los Magos se encuentran con Herodes antes de continuar su camino hacia el portal.',
+  },
+  {
+    image: '/images/foto-14.webp',
+    alt: 'Vecinos representan los oficios y la vida cotidiana de Belén',
+    eyebrow: 'El pueblo de Belén',
+    title: 'Oficios y vida cotidiana',
+    description:
+      'Los vecinos dan vida a los oficios, los puestos y las escenas cotidianas de un pueblo de otra época.',
+  },
+  {
+    image: '/images/foto-01.webp',
+    alt: 'Un Rey Mago se arrodilla ante María, José y el Niño Jesús',
+    eyebrow: 'El portal',
+    title: 'La Adoración',
+    description:
+      'Melchor, Gaspar y Baltasar llegan al portal para ofrecer sus presentes al Niño Jesús.',
+  },
+];
+
+const gallery = [
+  { image: '/images/foto-02-thumb.webp', alt: 'María y José durante la representación' },
+  { image: '/images/foto-03-thumb.webp', alt: 'Un Rey Mago ofrece sus presentes' },
+  { image: '/images/foto-06-thumb.webp', alt: 'María con el Niño Jesús en el pesebre' },
+  { image: '/images/foto-11-thumb.webp', alt: 'El escenario del palacio de Herodes' },
+  { image: '/images/foto-15-thumb.webp', alt: 'Un puesto de artesanos en Belén' },
+  { image: '/images/foto-05-thumb.webp', alt: 'Melchor, Gaspar y Baltasar en Puente Viesgo' },
+];
+---
+
+<BaseLayout>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Inicio · Auto Sacramental de Puente Viesgo">
+        <img
+          src="/images/logo-asociacion.webp"
+          alt="Logotipo de la Asociación Amigos de la Cabalgata de Puente Viesgo"
+          width="52"
+          height="52"
+        />
+        <span class="brand-name">Auto Sacramental y Cabalgata de Reyes de Puente Viesgo</span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#programa">Programa</a>
+        <a href="#recorrido">Recorrido</a>
+        <a href="#escenas">El Auto Sacramental</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <img
+        class="hero-image"
+        src="/images/foto-05.webp"
+        alt="Sus Majestades de Oriente en el Auto Sacramental de Puente Viesgo"
+        fetchpriority="high"
+      />
+      <div class="hero-shade"></div>
+      <div class="hero-content page-width">
+        <p class="hero-kicker">Fiesta de Interés Turístico de la Comunidad Autónoma de Cantabria</p>
+        <h1 id="hero-title">
+          <span>Auto Sacramental</span>
+          <span>y Cabalgata de Reyes</span>
+          <span>de Puente Viesgo</span>
+        </h1>
+        <div class="hero-date">
+          <span class="date-day">05</span>
+          <span class="date-details"><strong>ENERO 2027</strong><small>Martes · desde las 19:00 h</small></span>
+        </div>
+        <div class="countdown" id="countdown" aria-label="Cuenta atrás hasta el 5 de enero de 2027">
+          <div><strong data-countdown="days">00</strong><span>Días</span></div>
+          <div><strong data-countdown="hours">00</strong><span>Horas</span></div>
+          <div><strong data-countdown="minutes">00</strong><span>Minutos</span></div>
+          <div><strong data-countdown="seconds">00</strong><span>Segundos</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#programa">Programa de la noche <span aria-hidden="true">↓</span></a>
+          <a class="button button-outline" href="#recorrido">Explorar el recorrido</a>
+        </div>
+      </div>
+      <div class="hero-caption">Auto Sacramental · Puente Viesgo, Cantabria</div>
+      <a class="hero-scroll" href="#programa" aria-label="Desplazarse al programa">
+        <span></span> Desliza para descubrir
+      </a>
+    </section>
+
+    <section class="program-section section-space" id="programa" aria-labelledby="program-title">
+      <div class="page-width program-layout">
+        <div class="section-heading">
+          <p class="eyebrow">MARTES, 5 DE ENERO DE 2027</p>
+          <h2 id="program-title">La noche más <em>mágica</em> del año</h2>
+          <p>
+            A partir de las 19:00 h, el Auto Sacramental y las tres comitivas recorren Puente Viesgo.
+            Consulta el mapa y las indicaciones antes de llegar.
+          </p>
+          <a class="text-link" href="#recorrido">Ver recorrido y escenas <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="event-card">
+          <div class="event-card-top">
+            <span class="event-time">19<span>:00</span></span>
+            <span class="event-label">PUENTE VIESGO · CANTABRIA</span>
+          </div>
+          <div class="event-card-body">
+            <h3>Auto Sacramental<br />y Cabalgata de Reyes</h3>
+            <p>Representación viviente del Nacimiento y llegada de Melchor, Gaspar y Baltasar.</p>
+            <dl>
+              <div><dt>Fecha</dt><dd>Martes, 5 de enero de 2027</dd></div>
+              <div><dt>Inicio</dt><dd>19:00 h</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="route-section section-space" id="recorrido" aria-labelledby="route-title">
+      <div class="page-width">
+        <div class="route-heading">
+          <div class="section-heading">
+            <h2 id="route-title">Recorrido aproximado</h2>
+            <p>Consulta el trazado de las tres comitivas, las escenas y los aparcamientos públicos.</p>
+          </div>
+          <div class="map-legend" aria-label="Leyenda del mapa">
+            <span><i class="legend-dot legend-family"></i>Sagrada Familia</span>
+            <span><i class="legend-dot legend-governor"></i>Gobernador</span>
+            <span><i class="legend-dot legend-kings"></i>Reyes Magos</span>
+            <span><i class="legend-car">P</i>Aparcamiento</span>
+          </div>
+        </div>
+
+        <div class="route-filters" role="group" aria-label="Filtrar recorridos del mapa">
+          <button class="route-filter is-active" type="button" data-route="all" aria-pressed="true">Todos</button>
+          <button class="route-filter" type="button" data-route="family" aria-pressed="false">Sagrada Familia</button>
+          <button class="route-filter" type="button" data-route="governor" aria-pressed="false">Gobernador</button>
+          <button class="route-filter" type="button" data-route="kings" aria-pressed="false">Reyes Magos</button>
+        </div>
+
+        <div class="route-map-grid">
+          <div class="map-frame">
+            <div id="route-map" class="route-map" role="application" aria-label="Mapa interactivo de escenas, recorridos y aparcamientos"></div>
+            <div class="map-credit">Cartografía base © OpenStreetMap contributors</div>
+          </div>
+          <aside class="route-panel" aria-label="Escenas del recorrido">
+            <div class="panel-heading">
+              <p class="eyebrow">PUNTOS DEL RECORRIDO</p>
+              <h3>Escenas y lugares</h3>
+            </div>
+            <div class="stop-list">
+              <button class="stop-item" type="button" data-point="P">
+                <span class="stop-marker stop-marker-start">↗</span>
+                <span><strong>Salida de la comitiva</strong><small>Presa del Pas en Puente Viesgo</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="H">
+                <span class="stop-marker">H</span>
+                <span><strong>Palacio de Herodes</strong><small>Antigua estación</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="M">
+                <span class="stop-marker">M</span>
+                <span><strong>Mujeres hebreas</strong><small>Ubicación aproximada</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="S">
+                <span class="stop-marker">E</span>
+                <span><strong>Escena Posada</strong><small>Ubicación aproximada</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="O">
+                <span class="stop-marker">O</span>
+                <span><strong>Oficios</strong><small>Zona Iglesia</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="G">
+                <span class="stop-marker">G</span>
+                <span><strong>Balcón del Gobernador</strong><small>Ayuntamiento</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="B">
+                <span class="stop-marker">B</span>
+                <span><strong>El portal de Belén</strong><small>Parque del Gran Hotel Balneario</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="stop-item" type="button" data-point="T">
+                <span class="stop-marker stop-marker-pending">T</span>
+                <span><strong>Tronos de los Reyes</strong><small>Ayuntamiento · ubicación por confirmar</small></span>
+                <span class="stop-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+            <p class="map-note">
+              El recorrido refleja la cartografía facilitada. La escena de las mujeres hebreas es aproximada
+              y el escenario de los tronos está pendiente de confirmar.
+            </p>
+          </aside>
+        </div>
+
+        <div class="visitor-info">
+          <article class="access-card">
+            <span class="info-icon" aria-hidden="true">♿</span>
+            <div>
+              <p class="eyebrow">ACCESIBILIDAD</p>
+              <h3>Una celebración accesible</h3>
+              <p>
+                La cabalgata es accesible para personas con movilidad reducida.
+                La información disponible no delimita una plaza reservada concreta: consulta a la organización
+                para elegir el punto de observación más adecuado.
+              </p>
+            </div>
+          </article>
+          <article class="parking-card">
+            <span class="info-icon" aria-hidden="true">P</span>
+            <div>
+              <p class="eyebrow">CÓMO LLEGAR</p>
+              <h3>Aparcamientos cartografiados</h3>
+              <p>
+                El mapa señala aparcamientos públicos que estarán accesibles y no estarán afectados por los cortes de tráfico por la cabalgata.
+                Sigue la señalización y llega con antelación.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="scenes-section section-space" id="escenas" aria-labelledby="scenes-title">
+      <div class="page-width">
+        <div class="section-heading scenes-heading">
+          <p class="eyebrow">EL AUTO SACRAMENTAL</p>
+          <h2 id="scenes-title">Escenas de la representación</h2>
+        </div>
+        <div class="scene-grid">
+          {scenes.map((scene, index) => (
+            <article class={`scene-card scene-card-${index + 1}`}>
+              <div class="scene-image-wrap">
+                <img src={scene.image} alt={scene.alt} loading="lazy" />
+                <span class="scene-index">0{index + 1}</span>
+              </div>
+              <div class="scene-copy">
+                <p class="eyebrow">{scene.eyebrow}</p>
+                <h3>{scene.title}</h3>
+                <p>{scene.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="heritage-section" id="historia" aria-labelledby="heritage-title">
+      <div class="heritage-photo">
+        <img src="/images/foto-14.webp" alt="Vecinos de Puente Viesgo recrean los oficios de Belén" loading="lazy" />
+        <span>Auto Sacramental de Puente Viesgo</span>
+      </div>
+      <div class="heritage-copy">
+        <p class="eyebrow">Desde 1990</p>
+        <p>
+          Desde 1990, los vecinos de Puente Viesgo recrean los pasajes del Nacimiento y la llegada de los
+          Reyes Magos. El vestuario, la ambientación de época y las escenas convierten cada rincón en parte
+          del relato.
+        </p>
+        <p>
+          En junio de 2022, el Gobierno de Cantabria reconoció el Auto Sacramental como Fiesta de Interés
+          Turístico de la Comunidad Autónoma.
+        </p>
+        <a
+          class="text-link light-link"
+          href="https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=373374"
+          target="_blank"
+          rel="noreferrer"
+        >Consultar la declaración en el BOC <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="gallery-section section-space" aria-labelledby="gallery-title">
+      <div class="page-width">
+        <div class="gallery-heading">
+          <div class="section-heading">
+            <p class="eyebrow">MEMORIA EN IMÁGENES</p>
+            <h2 id="gallery-title">Instantes de <em>la noche</em></h2>
+          </div>
+          <p>Escenas del archivo fotográfico del 5 de enero de 2025.</p>
+        </div>
+        <div class="gallery-grid">
+          {gallery.map((photo, index) => (
+            <figure class={`gallery-photo gallery-photo-${index + 1}`}>
+              <img src={photo.image} alt={photo.alt} loading="lazy" />
+            </figure>
+          ))}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-inner">
+      <a class="footer-brand" href="#inicio">
+        <img src="/images/logo-asociacion.webp" alt="" width="46" height="46" loading="lazy" />
+        <span><strong>Auto Sacramental</strong><small>Asociación Amigos de la Cabalgata de Puente Viesgo</small></span>
+      </a>
+      <p>Puente Viesgo · Cantabria<br />5 de enero de 2027</p>
+      <a class="back-to-top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script is:inline>
+    (() => {
+      const target = new Date('2027-01-05T19:00:00+01:00').getTime();
+      const fields = {
+        days: document.querySelector('[data-countdown="days"]'),
+        hours: document.querySelector('[data-countdown="hours"]'),
+        minutes: document.querySelector('[data-countdown="minutes"]'),
+        seconds: document.querySelector('[data-countdown="seconds"]'),
+      };
+
+      const updateCountdown = () => {
+        const remaining = Math.max(0, target - Date.now());
+        const days = Math.floor(remaining / 86400000);
+        const hours = Math.floor((remaining % 86400000) / 3600000);
+        const minutes = Math.floor((remaining % 3600000) / 60000);
+        const seconds = Math.floor((remaining % 60000) / 1000);
+
+        fields.days.textContent = String(days).padStart(2, '0');
+        fields.hours.textContent = String(hours).padStart(2, '0');
+        fields.minutes.textContent = String(minutes).padStart(2, '0');
+        fields.seconds.textContent = String(seconds).padStart(2, '0');
+
+        if (remaining === 0) {
+          document.getElementById('countdown')?.setAttribute('aria-label', 'La celebración ha comenzado');
+        }
+      };
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+    })();
+  </script>
+</BaseLayout>
