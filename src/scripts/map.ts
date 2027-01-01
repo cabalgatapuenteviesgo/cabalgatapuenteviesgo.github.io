@@ -71,6 +71,15 @@ if (mapElement) {
       };
     }
 
+    if (point.id === 'O') {
+      return {
+        ...point,
+        name: 'Oficios',
+        type: 'Escena',
+        desc: 'Lavandería, herrería, carpintería, panadería, labores textiles y asado de chorizo.',
+      };
+    }
+
     return point;
   });
 
@@ -78,7 +87,7 @@ if (mapElement) {
     id: 'O',
     name: 'Oficios',
     type: 'Escena',
-    desc: 'Zona Iglesia.',
+    desc: 'Lavandería, herrería, carpintería, panadería, labores textiles y asado de chorizo.',
     lat: 43.299335,
     lon: -3.9644122,
     xy: [433.9, 158],
@@ -138,8 +147,10 @@ if (mapElement) {
   }
 
   const parkingPlaces = [
-    { name: 'Aparcamiento público · zona oeste', lat: 43.2980589, lon: -3.9680722 },
-    { name: 'Aparcamiento · Centro de Arte Rupestre', lat: 43.2954649, lon: -3.9686793 },
+    { lat: 43.2980589, lon: -3.9680722 },
+    { lat: 43.2954649, lon: -3.9686793 },
+    { lat: 43.2990042, lon: -3.9623349 },
+    { lat: 43.2963262, lon: -3.9650965 },
   ];
 
   for (const parking of parkingPlaces) {
@@ -152,13 +163,7 @@ if (mapElement) {
     });
     const marker = L.marker([parking.lat, parking.lon], { icon }).addTo(map);
 
-    marker.bindPopup(
-      makePopup(
-        parking.name,
-        'OpenStreetMap · acceso público',
-        'Aparcamiento público cartografiado junto al Centro de Arte Rupestre. Confirma su disponibilidad y los posibles cortes con la señalización municipal.',
-      ),
-    );
+    marker.bindPopup('Parking público gratuito');
   }
 
   map.fitBounds(L.latLngBounds(routeBounds), { padding: [30, 30], maxZoom: 16 });

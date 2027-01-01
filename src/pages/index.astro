@@ -8,23 +8,23 @@ const scenes = [
     eyebrow: 'La Sagrada Familia',
     title: 'El camino a Belén',
     description:
-      'María y José recorren el pueblo buscando refugio. Su llegada da comienzo al relato del Nacimiento.',
+      'María y José recorren el pueblo buscando posada. Su llegada da comienzo al relato del Nacimiento.',
   },
   {
     image: '/images/foto-12.webp',
     alt: 'El palacio de Herodes, recreado con decorados y personajes de época',
     eyebrow: 'La corte de Herodes',
-    title: 'Una visita al palacio',
+    title: 'El palacio de Herodes',
     description:
       'Los Magos se encuentran con Herodes antes de continuar su camino hacia el portal.',
   },
   {
     image: '/images/foto-14.webp',
-    alt: 'Vecinos representan los oficios y la vida cotidiana de Belén',
+    alt: 'Representación de los oficios y la vida cotidiana de Belén',
     eyebrow: 'El pueblo de Belén',
     title: 'Oficios y vida cotidiana',
     description:
-      'Los vecinos dan vida a los oficios, los puestos y las escenas cotidianas de un pueblo de otra época.',
+      'Lavandería, herrería, carpintería, panadería, labores textiles y asado de chorizo recrean la vida cotidiana de Belén.',
   },
   {
     image: '/images/foto-01.webp',
@@ -34,16 +34,15 @@ const scenes = [
     description:
       'Melchor, Gaspar y Baltasar llegan al portal para ofrecer sus presentes al Niño Jesús.',
   },
+  {
+    image: '/images/foto-05.webp',
+    alt: 'Los Reyes Magos reciben a los niños y niñas en Puente Viesgo',
+    eyebrow: 'El encuentro con Sus Majestades',
+    title: 'Los Reyes Magos reciben a todos los niños y niñas',
+    description: 'En los jardines del Ayuntamiento, los más pequeños podrán fotografiarse con Sus Majestades.',
+  },
 ];
 
-const gallery = [
-  { image: '/images/foto-02-thumb.webp', alt: 'María y José durante la representación' },
-  { image: '/images/foto-03-thumb.webp', alt: 'Un Rey Mago ofrece sus presentes' },
-  { image: '/images/foto-06-thumb.webp', alt: 'María con el Niño Jesús en el pesebre' },
-  { image: '/images/foto-11-thumb.webp', alt: 'El escenario del palacio de Herodes' },
-  { image: '/images/foto-15-thumb.webp', alt: 'Un puesto de artesanos en Belén' },
-  { image: '/images/foto-05-thumb.webp', alt: 'Melchor, Gaspar y Baltasar en Puente Viesgo' },
-];
 ---
 
 <BaseLayout>
@@ -188,7 +187,7 @@ const gallery = [
               </button>
               <button class="stop-item" type="button" data-point="O">
                 <span class="stop-marker">O</span>
-                <span><strong>Oficios</strong><small>Zona Iglesia</small></span>
+                <span><strong>Oficios</strong><small>Lavandería, herrería, carpintería, panadería, labores textiles y asado de chorizo</small></span>
                 <span class="stop-arrow" aria-hidden="true">↗</span>
               </button>
               <button class="stop-item" type="button" data-point="G">
@@ -267,15 +266,14 @@ const gallery = [
 
     <section class="heritage-section" id="historia" aria-labelledby="heritage-title">
       <div class="heritage-photo">
-        <img src="/images/foto-14.webp" alt="Vecinos de Puente Viesgo recrean los oficios de Belén" loading="lazy" />
+        <img src="/images/foto-14.webp" alt="Representación de los oficios de Belén en Puente Viesgo" loading="lazy" />
         <span>Auto Sacramental de Puente Viesgo</span>
       </div>
       <div class="heritage-copy">
         <p class="eyebrow">Desde 1990</p>
         <p>
-          Desde 1990, los vecinos de Puente Viesgo recrean los pasajes del Nacimiento y la llegada de los
-          Reyes Magos. El vestuario, la ambientación de época y las escenas convierten cada rincón en parte
-          del relato.
+          Desde 1990, Puente Viesgo recrea los pasajes del Nacimiento y la llegada de los Reyes Magos.
+          El vestuario, la ambientación de época y las escenas convierten cada rincón en parte del relato.
         </p>
         <p>
           En junio de 2022, el Gobierno de Cantabria reconoció el Auto Sacramental como Fiesta de Interés
@@ -290,25 +288,6 @@ const gallery = [
       </div>
     </section>
 
-    <section class="gallery-section section-space" aria-labelledby="gallery-title">
-      <div class="page-width">
-        <div class="gallery-heading">
-          <div class="section-heading">
-            <p class="eyebrow">MEMORIA EN IMÁGENES</p>
-            <h2 id="gallery-title">Instantes de <em>la noche</em></h2>
-          </div>
-          <p>Escenas del archivo fotográfico del 5 de enero de 2025.</p>
-        </div>
-        <div class="gallery-grid">
-          {gallery.map((photo, index) => (
-            <figure class={`gallery-photo gallery-photo-${index + 1}`}>
-              <img src={photo.image} alt={photo.alt} loading="lazy" />
-            </figure>
-          ))}
-        </div>
-      </div>
-    </section>
-
     <section class="instagram-section" aria-labelledby="instagram-title">
       <div class="page-width instagram-inner">
         <div class="instagram-mark" aria-hidden="true">
@@ -318,18 +297,19 @@ const gallery = [
             <circle cx="17.5" cy="6.8" r="1" fill="currentColor" />
           </svg>
         </div>
+        <p class="eyebrow">DESCUBRE LOS INSTANTES</p>
         <h2 id="instagram-title">Síguenos en Instagram</h2>
         <p class="instagram-copy">
-          Sigue a la cuenta oficial de la Cabalgata de Puente Viesgo para ver nuestras últimas publicaciones.
+          Visita la cuenta oficial para ver fotos y publicaciones de la Cabalgata de Puente Viesgo.
         </p>
         <a
           class="instagram-link"
           href="https://www.instagram.com/cabalgatadepuenteviesgo/"
           target="_blank"
           rel="noreferrer"
-          aria-label="Ver las últimas publicaciones de @cabalgatadepuenteviesgo en Instagram"
+          aria-label="Ver fotos y publicaciones de @cabalgatadepuenteviesgo en Instagram"
         >
-          <span>@cabalgatadepuenteviesgo</span>
+          <span>Ver fotos en Instagram · @cabalgatadepuenteviesgo</span>
           <span aria-hidden="true">↗</span>
         </a>
       </div>

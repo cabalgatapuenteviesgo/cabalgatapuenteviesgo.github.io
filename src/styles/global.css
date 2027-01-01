@@ -826,6 +826,10 @@ h2 {
   background: var(--white);
 }
 
+.scene-card-5 {
+  grid-column: span 2;
+}
+
 .scene-image-wrap {
   position: relative;
   height: 205px;
@@ -853,6 +857,10 @@ h2 {
 
 .scene-card-3 .scene-image-wrap img {
   object-position: 50% 42%;
+}
+
+.scene-card-5 .scene-image-wrap img {
+  object-position: 50% 30%;
 }
 
 .scene-index {
@@ -1589,6 +1597,10 @@ h2 {
 
   .scene-grid {
     grid-template-columns: 1fr;
+  }
+
+  .scene-card-5 {
+    grid-column: auto;
   }
 
   .scene-image-wrap {
