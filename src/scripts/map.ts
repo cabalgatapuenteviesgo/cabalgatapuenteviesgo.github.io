@@ -62,6 +62,15 @@ if (mapElement) {
       };
     }
 
+    if (point.id === 'T') {
+      return {
+        ...point,
+        name: 'Jardines del Ayuntamiento de Puente Viesgo',
+        type: 'Tronos de los Reyes',
+        desc: 'Escenario de los tronos de los Reyes Magos.',
+      };
+    }
+
     return point;
   });
 
@@ -114,9 +123,7 @@ if (mapElement) {
   for (const point of mapPoints) {
     const pinClass = point.id === 'P'
       ? 'map-pin map-pin--start'
-      : point.id === 'T'
-        ? 'map-pin map-pin--pending'
-        : 'map-pin';
+      : 'map-pin';
     const pinLabel = point.id === 'P' ? '↗' : point.id === 'S' ? 'E' : point.id;
     const icon = L.divIcon({
       className: 'map-pin-wrap',
