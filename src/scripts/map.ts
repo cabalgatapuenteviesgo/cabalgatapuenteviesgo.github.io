@@ -76,7 +76,7 @@ if (mapElement) {
         ...point,
         name: 'Oficios',
         type: 'Escena',
-        desc: 'Lavandería, herrería, carpintería, panadería, labores textiles y asado de chorizo.',
+        desc: 'Lavandería, herrería, carpintería, panadería, labores textiles y asador.',
       };
     }
 
@@ -87,7 +87,7 @@ if (mapElement) {
     id: 'O',
     name: 'Oficios',
     type: 'Escena',
-    desc: 'Lavandería, herrería, carpintería, panadería, labores textiles y asado de chorizo.',
+    desc: 'Lavandería, herrería, carpintería, panadería, labores textiles y asador.',
     lat: 43.299335,
     lon: -3.9644122,
     xy: [433.9, 158],
@@ -147,6 +147,7 @@ if (mapElement) {
   }
 
   const parkingPlaces = [
+    { lat: 43.300739, lon: -3.966423 },
     { lat: 43.2980589, lon: -3.9680722 },
     { lat: 43.2954649, lon: -3.9686793 },
     { lat: 43.2990042, lon: -3.9623349 },
