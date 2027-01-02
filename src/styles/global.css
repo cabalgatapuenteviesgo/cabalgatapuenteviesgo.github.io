@@ -856,11 +856,7 @@ h2 {
 }
 
 .scene-card-5 .scene-image-wrap img {
-  object-position: 50% 30%;
-}
-
-.scene-card-8 {
- grid-column: span 2;
+ object-position: 50% 30%;
 }
 
 .scene-index {
@@ -1599,9 +1595,6 @@ h2 {
     grid-template-columns: 1fr;
   }
 
-  .scene-card-5 {
-    grid-column: auto;
-  }
 
   .scene-image-wrap {
     height: 225px;
